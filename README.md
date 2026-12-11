@@ -1,20 +1,27 @@
-# Thiago Peñaloza
+<p><img src="https://raw.githubusercontent.com/ThiagoPenaloza/ThiagoPenaloza/main/landscape.svg" width="100%" alt="Thiago Peñaloza · AI Engineer and founder of Kation"></p>
 
-I build AI applications and test how language models handle code, tools, and incomplete instructions. I’m based in Porto Alegre, Brazil, and I work in English and Portuguese.
+I build AI applications at [Kation](https://kationcorp.com) and test how language models write code and use tools. At Scale AI, I worked on **20+ AI training and evaluation projects** as a contributor and technical reviewer.
 
-At [Kation](https://kationcorp.com), I’m building [Aviss](https://aviss.app), an iOS app that turns a goal into milestones and a weekly check-in. Previously, I worked on 20+ AI training and evaluation projects at Scale AI as a contributor and technical reviewer.
+## Selected work
 
-## Can a model spot what a grading rubric leaves out?
+### [Lacuna](https://github.com/ThiagoPenaloza/lacuna-rubric-partner-eval) · LLM evaluation
 
-I built [Lacuna](https://github.com/ThiagoPenaloza/lacuna-rubric-partner-eval) for the micro1 Eval Hackathon to explore that question. The benchmark has six synthetic tasks and 24 offline Python tests.
+Can a model spot what a grading rubric leaves out? I built a Python benchmark with six scenarios and 24 offline tests for the micro1 Eval Hackathon.
 
-In a small local run, Qwen2.5 7B followed the response format in all six cases. Only two passed every automated content check. [One date-parsing example](https://github.com/ThiagoPenaloza/lacuna-rubric-partner-eval/blob/main/results/english_qwen2.5_7b/code_05.json) exposed a weakness in the grader itself. The model described both required behaviors, but the wording fell outside the patterns the grader recognized.
+A [date-parsing case](https://github.com/ThiagoPenaloza/lacuna-rubric-partner-eval/blob/main/results/english_qwen2.5_7b/code_05.json) exposed a flaw in the grader. The model caught both missing requirements, but the grader rejected its answer because the words appeared in a different order.
 
-[Grader](https://github.com/ThiagoPenaloza/lacuna-rubric-partner-eval/blob/main/eval/metagrader.py#L73) · [Tests](https://github.com/ThiagoPenaloza/lacuna-rubric-partner-eval/blob/main/eval/test_metagrader.py) · [Failure analysis](https://github.com/ThiagoPenaloza/lacuna-rubric-partner-eval/blob/main/results/english_qwen2.5_7b/provisional_review.md) · [Video walkthrough](https://youtu.be/HlK4SMBlTt8)
+[Watch the demo](https://youtu.be/HlK4SMBlTt8) · [Explore the tests](https://github.com/ThiagoPenaloza/lacuna-rubric-partner-eval/blob/main/eval/test_metagrader.py) · [Read the analysis](https://github.com/ThiagoPenaloza/lacuna-rubric-partner-eval/blob/main/results/english_qwen2.5_7b/provisional_review.md)
 
-## Other projects
+### [UNMUTE](https://github.com/hackton-da-silva/Adriana-ai) · Voice AI
 
-- **Industrial voice assistant** — Our team placed third at the UNMUTE AI Hackathon. We built a voice prototype that helps technicians investigate equipment faults using simulated factory data. I delivered the final pitch.
-- **[FURIA · Know Your Fan](https://github.com/ThiagoPenaloza/furia-know-your-fan)** — I built a fan onboarding prototype for a developer challenge using Next.js, MongoDB, social sign-in, and AWS document analysis.
+Our team built a Portuguese-speaking assistant that helps technicians investigate equipment faults using maintenance manuals and simulated factory data. I gave the final pitch, and we placed **3rd out of 13 teams** at the UNMUTE AI Hackathon.
 
-I’m open to remote AI engineering, model evaluation, and software engineering roles from Brazil. [Connect on LinkedIn](https://www.linkedin.com/in/thiago-penaloza-a3aa691b8/).
+### [Aviss](https://aviss.app) · iOS
+
+I’m building an AI coach that turns a personal goal into a plan with milestones. A two-minute check-in helps users reflect on what worked and plan their next step.
+
+---
+
+`Python` `TypeScript` `C++` `React Native` `Next.js` `SQL`
+
+Based in Brazil and open to remote roles in AI engineering and model evaluation. [Connect on LinkedIn ↗](https://www.linkedin.com/in/thiago-penaloza-a3aa691b8/)
